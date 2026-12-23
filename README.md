@@ -40,7 +40,7 @@ Modern browsers with WebAssembly, Canvas, and Web Workers can handle tasks that 
 | [PDF.js](https://mozilla.github.io/pdf.js/) | Mozilla's open-source PDF viewer for the web. |
 | [PDF-LIB](https://pdf-lib.js.org/) | Create and modify PDFs in any JavaScript environment. |
 | [Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Self-hosted PDF manipulation tool. |
-| [PDFFields](https://www.pdffields.com/) | Browser-local PDF, spreadsheet, vCard & accounting conversion workbench running 100% client-side with zero file uploads. |
+| [PDFFields](https://www.pdffields.com/) | Browser-local PDF, spreadsheet, vCard & accounting conversion workbench; core processing runs client-side with no uploads by default. |
 
 ## Image Tools
 
